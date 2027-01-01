@@ -3,6 +3,10 @@
   <head>
     <base target="_top">
     <meta charset="utf-8">
+    <!-- 公開アドレス（shared-folder-sync.giga-school.com）の一番上を開いた人を、案内のページ（about.html）へ送る。
+         このファイルは GAS の型紙なので、GitHub Pages からそのまま開いても、使える画面にならない。
+         GAS の上では、下の囲みの中は出力されない（tools/check-entry.mjs が見ている）。 -->
+    <? if (false) { ?><script>location.replace('about.html');</script><? } ?>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>共有フォルダ同期くん</title>
     <!--
